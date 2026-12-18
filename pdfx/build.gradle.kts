@@ -6,7 +6,7 @@ plugins {
     signing
 }
 
-kotlin { jvmToolchain(17) }
+kotlin { jvmToolchain(21) }
 
 java {
     withSourcesJar()
@@ -17,10 +17,11 @@ java {
 tasks.named<Jar>("javadocJar") { from(rootProject.file("README.md")) }
 
 dependencies {
-    implementation("com.github.librepdf:openpdf:2.0.3")
-    implementation("org.apache.xmlgraphics:batik-transcoder:1.18")
-    implementation("org.apache.xmlgraphics:batik-codec:1.18")
-    testImplementation("org.apache.pdfbox:pdfbox:2.0.24")
+    implementation("com.github.librepdf:openpdf:2.4.1")
+    implementation("org.apache.xmlgraphics:batik-transcoder:1.20")
+    implementation("org.apache.xmlgraphics:batik-codec:1.20")
+
+    testImplementation("org.apache.pdfbox:pdfbox:2.0.37")
     testImplementation(kotlin("test"))
 }
 

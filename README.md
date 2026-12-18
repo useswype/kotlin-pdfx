@@ -8,6 +8,8 @@ A Kotlin/JVM library for creating PDFs easily with sane default values and frien
 PDFx enables users to build beautiful PDFs without spending time on boilerplate or
 configuration.
 
+PDFx uses a Java 21 toolchain and requires Java 21 or later at runtime.
+
 ## Examples
 
 | Example | Source | Rendered PDF | Generate |

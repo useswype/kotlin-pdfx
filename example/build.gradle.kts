@@ -3,7 +3,7 @@ plugins {
     application
 }
 
-kotlin { jvmToolchain(17) }
+kotlin { jvmToolchain(21) }
 
 dependencies { implementation(project(":pdfx")) }
 
